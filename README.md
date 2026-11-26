@@ -1,15 +1,7 @@
-## Hi, I'm Jacob 👋
+**Hi, I'm Jacob.**
 
-CS + Math & Chinese at Washington University in St. Louis (class of 2029). I like building practical tools for problems I actually have.
+I'm studying CS, Math, and Chinese at WashU (class of 2029). Lately I've been building iOS and Mac apps in Swift, mostly tools I actually want to use.
 
-- 🛠️ **Building:** iOS and macOS apps in Swift and SwiftUI
-- 🤖 **Working with:** the Claude API and LLM-powered tools
-- 🇨🇳 **Learning:** Mandarin (3rd-year Chinese plus a summer in Beijing)
-
-### Featured project
-
-**[AccuracyKeyboard](https://github.com/decker-j-s/AccuracyKeyboard)**: an iPhone keyboard and Mac app that check my Mandarin texts before I send them, with red/green tracked changes, pinyin, and a short explanation for every fix.
-
-### Find me
+The main one right now is [AccuracyKeyboard](https://github.com/decker-j-s/AccuracyKeyboard): I was texting in Chinese and my messages were understandable but not quite natural, so I built a keyboard that checks them before I send.
 
 [LinkedIn](https://www.linkedin.com/in/jacobsdecker/)
