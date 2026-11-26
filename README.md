@@ -1,4 +1,4 @@
-**Hi, I'm Jacob.**
+**Hi, I'm Jacob!**
 
 I'm studying CS, Math, and Chinese at WashU (class of 2029). Lately I've been building iOS and Mac apps in Swift, mostly tools I actually want to use.
 
